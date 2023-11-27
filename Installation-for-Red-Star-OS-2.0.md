@@ -39,10 +39,14 @@ Copy, then paste the kimfetch file to your home directory.
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-4.jpg)
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-5.jpg)
 
+After that, you may unmount the iso. 
+
 # Step 6:
-Open up the terminal. Shortcut location is shown in screenshot:
+Open up the terminal. The location is shown in screenshot:
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-1.jpg)
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-2.jpg)
+
+You may drag the icon to the menu bar to create a shortcut.
 
 # Step 7:
 Test the script by typing the following command:
@@ -76,12 +80,13 @@ bash ./kimfetch
 Save the file
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-3.jpg)
 
-You may now dismount the iso.
+# Step 10:
+Now close the editor. Back to your terminal, copy `bashrc` back to `.bashrc` by typing:
+```
+cp ./bashrc ./.bashrc
+```
 
 # Test It Out!
-Now close the editor. Back to your terminal, type in `exit` to close it. Then follow Step 6 to open the terminal.
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-1.jpg)
-
 You should now have a lovely neofetch like output each time you open the terminal.
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/10-1.jpg)
 
