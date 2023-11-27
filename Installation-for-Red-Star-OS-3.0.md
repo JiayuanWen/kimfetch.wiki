@@ -11,4 +11,7 @@ Download the script archive from [here](https://github.com/JiayuanWen/kimfetch/r
 Since the archive is in .7z format, you need [7-Zip](https://7-zip.org/) to extract the two files.
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2-1.jpg)
 
+# Step 3:
+Coming soon...
+
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
