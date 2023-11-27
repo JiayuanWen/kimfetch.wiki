@@ -8,4 +8,4 @@ Normal neofetch or screenfetch script won't execute on Red Star OS due to multip
 
 ### Entries:
 [[Installation tutorial]()]
-[[Screenshots]()]
+[[Screenshots](https://github.com/JiayuanWen/kimfetch/wiki/Screenshots)]
