@@ -84,6 +84,6 @@ Now close the editor. Back to your terminal, type in `exit` to close it. Then fo
 You should now have a lovely neofetch like output each time you open the terminal.
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/10-1.jpg)
 
-If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
+You may now dismount the iso. If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
