@@ -78,6 +78,7 @@ bash ./kimfetch
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-2.jpg)
 
 Save the file
+
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-3.jpg)
 
 # Step 10:
