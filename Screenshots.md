@@ -1,4 +1,4 @@
-[<- Back to homepage]()
+[<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
 
 ## Red Star OS 2.0
 <p align="left">
@@ -10,4 +10,4 @@
     Coming soon...
 </p>
 
-[<- Back to homepage]()
+[<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
