@@ -44,4 +44,46 @@ Open up the terminal. Shortcut location is shown in screenshot:
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-1.jpg)
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-2.jpg)
 
+# Step 7:
+Test the script by typing the following command:
+```
+bash ./kimfetch
+```
+If the script executes as expected, you may go to Step 8. Otherwise, grant the script permission with the following command:
+```
+chmod +x ./kimfetch
+```
+Now try the previous command again.
+
+# Step 8:
+Enter the following command to copy the `.bashrc` to `bashrc` so that it is visible:
+```
+cp ./.bashrc ./bashrc && chmod +wx ./bashrc
+```
+A file named bashrc should be visible in your home directory.
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/8-1.jpg)
+
+# Step 9:
+Double click on the bashrc file, a text editor should show up. 
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-1.jpg)
+
+Type in the following at the end of the file:
+```
+bash ./kimfetch
+```
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-2.jpg)
+
+Save the file
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-3.jpg)
+
+
+# Test It Out!
+Now close the editor. Back to your terminal, type in `exit` to close it. Then follow Step 6 to open the terminal.
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-1.jpg)
+
+You should now have a lovely neofetch like output each time you open the terminal.
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/10-1.jpg)
+
+If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
+
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
