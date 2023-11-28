@@ -106,7 +106,7 @@ To change the default size of the terminal, hover your cursor to either the left
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-2.jpg)
 
-The option the save current size of terminal as default is shown below:
+The option to save current size of terminal as default is shown below:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-3.jpg)
 
