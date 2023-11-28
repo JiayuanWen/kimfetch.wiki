@@ -45,14 +45,14 @@ Copy, then paste the kimfetch file to your home directory.
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-4.jpg)
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-5.jpg)
 
-After that, you may unmount the iso or unplug the USB. 
+After that, you may unmount the iso or unplug your USB. 
 
 # Step 6:
 Open up the terminal. The location is shown in screenshot:
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-1.jpg)
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-2.jpg)
 
-You may drag the icon to the menu bar to create a shortcut.
+You may drag the icon to the bottom menu bar to create a shortcut.
 
 # Step 7:
 Test the script by typing the following command:
@@ -93,9 +93,26 @@ Now close the editor. Back to your terminal, copy `bashrc` back to `.bashrc` by 
 cp ./bashrc ./.bashrc
 ```
 
+# Clean up:
+Test it out by either exiting and reopening the terminal, or enter the following command:
+```
+clear; ./kimfetch
+```
+Due to the default size of the terminal, your fetch might look like this:
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-1.jpg)
+
+To change the default size of the terminal, hover your cursor to either the left or right edge of the terminal window and drag it.
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-2.jpg)
+
+The option the save current size of terminal as default is shown below:
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-3.jpg)
+
 # Test It Out!
 You should now have a lovely neofetch like output each time you open the terminal.
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-4.jpg)
 
 If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
 
