@@ -21,7 +21,7 @@ Boot up your Red Star OS, login, then detach control from your VM (VirtualBox is
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/3a-2.jpg)
 
 ### Step 2b (PC):
-Boot up your Red Star PC and login. Then, plug in your USB drive.
+Boot up your Red Star and login. Then, plug in your USB drive.
 
 # Step 3:
 ### Step 3a (VM):
