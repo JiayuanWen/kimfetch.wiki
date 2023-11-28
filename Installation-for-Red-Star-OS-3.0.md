@@ -56,27 +56,35 @@ If nothing shows up, try `/mnt`
 cd /mnt/<your usb name>
 ```
 # Step 5:
-### Step 5a (VM):
-Follow exactly as I do to unlock root:
+On your terminal, unlock root with `rootsetting`:
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/5a-1.gif)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/5a.gif)
+For the first prompt, type in your system password. For the second prompt, create your desired root password (top is set password, bottom is confirmation).
 
-Create a folder for RedStar Tools at home directory
+Afterward, enter superuser mode with `su` command, type in the root password you created when asked. Your command prompt should turn from `$` to `#`
+
+# Step 6:
+Create a folder for RedStar Tools at root's home directory
 ```
-mkdir ~/redstartools
-```
-Copy the contents in the iso over
-```
-cp ./*
+mkdir ~/redstar-tools
 ```
 
-### Step 5b (PC):
+Copy the contents in the iso (or usb ) over
+```
+cp -r ./* ~/redstar-tools/
+```
+
+Now go to the `redstar-tools` directory:
+```
+cd ~/redstar-tools
+```
+
+# Step 7:
 Give `defuse.sh` permission to run:
 ```
 chmod u+x ./defuse.sh
 ```
 Reboot the system as instructed by script. \
 Alternatively, you can follow instructions [here](https://github.com/takeshixx/redstar-tools) to defuse Red Star OS manually. 
-
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
