@@ -1,6 +1,7 @@
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
 
 # Before Continuing
+* Red Star OS 3.0 has built-in anti-tamper measures, any modification to the system will result in boot-loop, system freeze, and file-system corruption. To disable these measures, we will be using [takeshix's RedStar Tools](https://github.com/takeshixx/redstar-tools).
 * Some steps diverge into two. You only have to follow one base on your scenario.
   * Steps labeled "a" denote steps to follow if your OS is installed on a Virtual Machine (VM).
   * Steps labeled "b" denote steps to follow if your OS is installed on a physical machine (PC). 
@@ -21,6 +22,29 @@ Skip to Step 3a.
 Since the archives are in .7z format, you need [7-Zip](https://7-zip.org/) to extract the files.
 
 # Step 3:
-Coming soon...
+### Step 3a (VM):
+Boot up your Red Star OS, login, then detach control from your VM (VirtualBox is Left Ctrl, VMware is Ctrl + Alt). Mount redstar-tools.iso to your VM. Screenshots below shows how to do it for VirtualBox 7.0.
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/3a-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/3a-2.jpg)
+
+### Step 3b (PC):
+Boot up your Red Star and login. Then, plug in your USB drive.
+
+# Step 4:
+### Step 4a (VM):
+Open up the terminal, shortcut location is shown below:
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-1.gif)
+
+Navigate into the iso with the following command:
+```
+cd /media/redstar-tools/
+```
+
+### Step 4b (PC):
+
+
+
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
