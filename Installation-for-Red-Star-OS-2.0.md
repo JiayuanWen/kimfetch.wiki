@@ -100,7 +100,7 @@ clear; ./kimfetch
 ```
 Due to the default size of the terminal, your fetch might look like this:
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-prob.jpg)
 
 To change the default size of the terminal, hover your cursor to either the left or right edge of the terminal window and drag it.
 
