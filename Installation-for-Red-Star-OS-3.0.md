@@ -1,7 +1,10 @@
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
 
-### Note:
-If you installed Red Star OS on a PC, you need a second PC to do the work. If you installed Red Star OS on a VM, do the work on your host system.
+### Read Before Continue:
+* Some steps diverge into two. You only have to follow one base on your scenario.
+  * Steps labeled "a" denote steps to follow if your OS is installed on a Virtual Machine (VM).
+  * Steps labeled "b" denote steps to follow if your OS is installed on a physical machine (PC). 
+* If you installed Red Star OS on a PC, you need a second PC and a USB flash drive to do the work; If you installed Red Star OS on a VM, do the work on your host system.
 
 # Step 1:
 ### Step 1a (VM):
