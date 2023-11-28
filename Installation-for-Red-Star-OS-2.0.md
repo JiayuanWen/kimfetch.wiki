@@ -53,18 +53,18 @@ You may drag the icon to the bottom menu bar to create a shortcut.
 
 # Step 6:
 Test the script by typing the following command:
-```
+``` bash
 bash ./kimfetch
 ```
 If the script executes as expected, you may go to Step 8. Otherwise, grant the script permission with the following command:
-```
+``` bash
 chmod +x ./kimfetch
 ```
 Now try the previous command again.
 
 # Step 7:
 Enter the following command to copy the `.bashrc` to `bashrc` so that it is visible:
-```
+``` bash
 cp ./.bashrc ./bashrc && chmod +wx ./bashrc
 ```
 A file named bashrc should be visible in your home directory.
@@ -77,7 +77,7 @@ Double click on the bashrc file, a text editor should show up.
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-1.jpg)
 
 Type in the following at the end of the file:
-```
+``` bash
 bash ./kimfetch
 ```
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-2.jpg)
@@ -88,13 +88,13 @@ Save the file
 
 # Step 9:
 Now close the editor. Back to your terminal, copy `bashrc` back to `.bashrc` by typing:
-```
+``` bash
 cp ./bashrc ./.bashrc
 ```
 
 # Clean up:
 Test it out by either exiting and reopening the terminal, or enter the following command:
-```
+``` bash
 clear; ./kimfetch
 ```
 Due to the default size of the terminal, your fetch might look like this:
