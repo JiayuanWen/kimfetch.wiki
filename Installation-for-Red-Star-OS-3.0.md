@@ -5,17 +5,17 @@ If you installed Red Star OS on a PC, you need a second PC to do the work. If yo
 
 # Step 1:
 ### Step 1a (VM):
-Download the script iso and RedStar Tools iso from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it somewhere convenient.
+Download the script iso and RedStar Tools iso from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save them somewhere convenient.
 
 ### Step 1b (PC):
-Plug in your USB drive, download the script file and RedStar Tools archive from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it to your USB drive.
+Plug in your USB drive, download the script file and RedStar Tools archive from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save them to your USB drive.
 
 # Step 2:
 ### Step 2a (VM):
-Extract the iso from the archive. Since the archive is in .7z format, you need [7-Zip](https://7-zip.org/) to extract the two files.
+Skip to Step 3a.
 
 ### Step 2b (PC):
-Skip to Step 3b.
+Since the archives are in .7z format, you need [7-Zip](https://7-zip.org/) to extract the files.
 
 # Step 3:
 Coming soon...
