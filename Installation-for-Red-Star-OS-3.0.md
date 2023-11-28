@@ -32,33 +32,31 @@ Boot up your Red Star OS, login, then detach control from your VM (VirtualBox is
 Boot up your Red Star and login. Then, plug in your USB drive.
 
 # Step 4:
-### Step 4a (VM):
 Open up the terminal, shortcut location is shown below:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-1.gif)
 
+### Step 4a (VM):
 Navigate into the iso with the following command:
 ```
 cd /media/redstar-tools/
 ```
 
 ### Step 4b (PC):
-Open up the terminal, shortcut location is shown below:
-
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-1.gif)
-
 Navigate into your USB with the following command:
 ```
-cd /media/<your usb name>
+cd /media/<your-usb-name>
 ```
 If nothing shows up, try `/mnt`
 ```
-cd /mnt/<your usb name>
+cd /mnt/<your-usb-name>
 ```
+
 # Step 5:
 On your terminal, unlock root with `rootsetting`:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/5a.gif)
+
 For the first prompt, type in your system password. For the second prompt, create your desired root password (top is set password, bottom is confirmation).
 
 Afterward, enter superuser mode with `su` command, type in the root password you created when asked. Your command prompt should turn from `$` to `#`
