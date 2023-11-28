@@ -1,50 +1,56 @@
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
 
 ### Note:
-If you installed Red Star OS on a physical PC, you need a second PC to do the work. If you installed Red Star OS on a virtual machine, do the work on your host system.
+If you installed Red Star OS on a physical PC, you need a second PC and a USB flash drive to do the work. If you installed Red Star OS on a virtual machine, do the work on your host system.
 
 # Step 1:
-Download the script archive from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it somewhere convenient.
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/1-1.JPG)
+### Step 1a (Virtual Machine):
+Download the script archive (first option) from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it somewhere convenient.
+
+### Step 1b (Physical PC):
+Plug in your USB drive, download the script file (second option) from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it to your USB drive.
 
 # Step 2:
-Since the archive is in .7z format, you need [7-Zip](https://7-zip.org/) to extract the two files.
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2-1.jpg)
+### Step 2a (Virtual Machine):
+Extract the iso from the archive. Since the archive is in .7z format, you need [7-Zip](https://7-zip.org/) to extract the two files.
+
+### Step 2b (Physical PC):
+Skip to Step 3b.
 
 # Step 3:
 ### Step 3a (Virtual Machine):
 Boot up your Red Star OS, login, then detach control from your VM (VirtualBox is Left Ctrl, VMware is Ctrl + Alt). Mount kimfetch.iso to your VM. Screenshots below shows how to do it for VirtualBox 7.0.
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3a-1.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3a-2.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/3a-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/3a-2.jpg)
 
 ### Step 3b (Physical PC):
-Coming soon...
+Boot up your Red Star PC and login. Then, plug in your USB drive.
 
 # Step 4:
 ### Step 4a (Virtual Machine):
 An icon should show up on your VM desktop. Red Star OS should also prompt you with what to do with the mounted iso. If no prompt, simply double-click the icon. 
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/4a-1.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/4a-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-1.jpg)
 
 ### Step 4b (Physical PC):
-Coming soon...
+A drive icon should show up on your desktop, double click it to open it.
 
 # Step 5:
 Copy, then paste the kimfetch file to your home directory.
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-2.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-3.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-4.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/5-5.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-2.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-3.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-4.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-5.jpg)
 
-After that, you may unmount the iso. 
+After that, you may unmount the iso or unplug the USB. 
 
 # Step 6:
 Open up the terminal. The location is shown in screenshot:
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-1.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/6-2.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-2.jpg)
 
 You may drag the icon to the menu bar to create a shortcut.
 
@@ -65,21 +71,21 @@ Enter the following command to copy the `.bashrc` to `bashrc` so that it is visi
 cp ./.bashrc ./bashrc && chmod +wx ./bashrc
 ```
 A file named bashrc should be visible in your home directory.
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/8-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/8-1.jpg)
 
 # Step 9:
 Double click on the bashrc file, a text editor should show up. 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-1.jpg)
 
 Type in the following at the end of the file:
 ```
 bash ./kimfetch
 ```
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-2.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-2.jpg)
 
 Save the file
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/9-3.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-3.jpg)
 
 # Step 10:
 Now close the editor. Back to your terminal, copy `bashrc` back to `.bashrc` by typing:
@@ -89,7 +95,7 @@ cp ./bashrc ./.bashrc
 
 # Test It Out!
 You should now have a lovely neofetch like output each time you open the terminal.
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/10-1.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-1.jpg)
 
 If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
 
