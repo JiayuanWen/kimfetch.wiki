@@ -38,24 +38,25 @@ Open up the terminal, shortcut location is shown below:
 
 ### Step 4a (VM):
 Navigate into the iso with the following command:
-```
+``` bash
 cd /media/redstar-tools/
 ```
 
 ### Step 4b (PC):
 Navigate into your USB with the following command:
-```
+``` bash
 cd /media/<your-usb-name>
 ```
 If nothing shows up, try `/mnt`
-```
+``` bash
 cd /mnt/<your-usb-name>
 ```
 
 # Step 5:
 On your terminal, unlock root with `rootsetting`:
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/5a.gif)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/5a.gif) \
+<sub><sub>Credit: [Mental Outlaw](https://www.youtube.com/@MentalOutlaw)</sub></sub>
 
 For the first prompt, type in your system password. For the second prompt, create your desired root password (top is set password, bottom is confirmation).
 
@@ -63,26 +64,32 @@ Afterward, enter superuser mode with `su` command, type in the root password you
 
 # Step 6:
 Create a folder for RedStar Tools at root's home directory
-```
+``` bash
 mkdir ~/redstar-tools
 ```
 
 Copy the contents in the iso (or usb ) over
-```
+``` bash
 cp -r ./* ~/redstar-tools/
 ```
 
 Now go to the `redstar-tools` directory:
-```
+``` bash
 cd ~/redstar-tools
 ```
 
 # Step 7:
 Give `defuse.sh` permission to run:
-```
+``` bash
 chmod u+x ./defuse.sh
 ```
 Reboot the system as instructed by script. \
-Alternatively, you can follow instructions [here](https://github.com/takeshixx/redstar-tools) to defuse Red Star OS manually. 
+Alternatively, you can follow instructions provided [here](https://github.com/takeshixx/redstar-tools) to defuse Red Star OS manually. 
+
+You may now choose to keep or remove RedStar Tools. To remove:
+``` bash
+cd ..
+rm -rf ./redstar-tools
+```
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
