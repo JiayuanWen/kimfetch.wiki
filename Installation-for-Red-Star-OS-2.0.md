@@ -45,6 +45,7 @@ After that, you may unmount the iso or unplug your USB.
 
 # Step 5:
 Open up the terminal. The location is shown in screenshot:
+
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-1.jpg)
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-2.jpg)
 
@@ -67,10 +68,12 @@ Enter the following command to copy the `.bashrc` to `bashrc` so that it is visi
 cp ./.bashrc ./bashrc && chmod +wx ./bashrc
 ```
 A file named bashrc should be visible in your home directory.
+
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/8-1.jpg)
 
 # Step 8:
 Double click on the bashrc file, a text editor should show up. 
+
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-1.jpg)
 
 Type in the following at the end of the file:
@@ -108,6 +111,7 @@ The option to save current size of terminal as default is shown below:
 
 # Test It Out!
 You should now have a lovely neofetch like output each time you open the terminal.
+
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-4.jpg)
 
 If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
