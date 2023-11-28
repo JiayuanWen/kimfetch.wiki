@@ -1,18 +1,19 @@
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
 
 ### Note:
-If you installed Red Star OS on a PC, you need a second PC and a USB flash drive to do the work. If you installed Red Star OS on a VM, do the work on your host system.
+* Some steps diverge into two. Steps labeled "a" denote steps to follow if your OS is installed on a Virtual Machine (VM); Steps labeled "b" denote steps to follow if your OS is installed on a physical machine (PC). You only have to follow one depend on your circumstance.
+* If you installed Red Star OS on a PC, you need a second PC and a USB flash drive to do the work. If you installed Red Star OS on a VM, do the work on your host system.
 
 # Step 1:
 ### Step 1a (VM):
-Download the script archive (first option) from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it somewhere convenient.
+Download the script iso from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it somewhere convenient.
 
 ### Step 1b (PC):
-Plug in your USB drive, download the script file (second option) from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it to your USB drive.
+Plug in your USB drive, download the script file from [here](https://github.com/JiayuanWen/kimfetch/releases/latest) and save it to your USB drive.
 
 # Step 2:
 ### Step 2a (VM):
-Extract the iso from the archive. Since the archive is in .7z format, you need [7-Zip](https://7-zip.org/) to extract the two files.
+Skip to Step 3a.
 
 ### Step 2b (PC):
 Skip to Step 3b.
