@@ -1,7 +1,7 @@
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
 
 # Before Continuing
-* Red Star OS 3.0 has built-in anti-tamper measures, any modification to the system will result in boot-loop, system freeze, and file-system corruption. To disable these measures, we will be using [RedStar Tools](https://github.com/takeshixx/redstar-tools) for Step 4-7.
+* Red Star OS 3.0 has built-in anti-tamper measures, any modification to the system will result in boot-loop, system freeze, or file-system corruption. To disable these measures, we will be using [RedStar Tools](https://github.com/takeshixx/redstar-tools) for Step 4-7.
 * Some steps diverge into two. You only have to follow one base on your scenario.
   * Steps labeled "a" denote steps to follow if your OS is installed on a Virtual Machine (VM).
   * Steps labeled "b" denote steps to follow if your OS is installed on a physical machine (PC). 
@@ -92,6 +92,8 @@ cd ..
 rm -rf ./redstar-tools
 ```
 
+Back to normal user mode by typing `exit`, make sure prompt is change from `#` back to `$`.
+
 You may now unmount your RedStar Tools iso. If you're installing via USB drive, keep it in.
 
 # Step 8:
@@ -103,5 +105,9 @@ Now, mount your kimfetch iso:
 
 ### Step 8b (PC):
 You may skip to Step 9.
+
+# Step 9:
+### Step 9a (VM):
+
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
