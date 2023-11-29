@@ -169,7 +169,7 @@ Change the window by dragging the bottom right corner:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-2.jpg)
 
-To button to save current size is located here:
+The button to save current size is located here:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-3.jpg)
 
