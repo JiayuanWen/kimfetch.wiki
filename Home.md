@@ -6,5 +6,5 @@ Kimfetch is a system information script resembling the likeness of [neofetch](ht
 
 * [[Installation for Red Star OS 2.0](https://github.com/JiayuanWen/kimfetch/wiki/Installation-for-Red-Star-OS-2.0)]
 * [[Installation for Red Star OS 3.0](https://github.com/JiayuanWen/kimfetch/wiki/Installation-for-Red-Star-OS-3.0)]
-* [[Script functions]()]
+* [[Script flags]()]
 * [[Screenshots](https://github.com/JiayuanWen/kimfetch/wiki/Screenshots)]
