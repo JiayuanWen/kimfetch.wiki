@@ -38,7 +38,7 @@ Open up the terminal, the location is shown below:
 
 You can create a shortcut by dragging it onto the dock:
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-2.gif)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-extra.gif)
 
 ### Step 4a (VM):
 Navigate into the iso with the following command:
@@ -173,6 +173,8 @@ To button to save current size is located here:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-3.jpg)
 
-You should now have 
+You should now have a lovely neofetch like output every time you open up the script.
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/screenshot2.png)
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
