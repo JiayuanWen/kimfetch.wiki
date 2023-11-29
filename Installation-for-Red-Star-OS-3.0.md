@@ -176,6 +176,6 @@ The button to save current size is located here:
 # Test It Out!
 You should now have a lovely neofetch like output every time you open up the script.
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/screenshot2.png)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/screenshot-2.png)
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
