@@ -51,6 +51,8 @@ Open up the terminal. The location is shown in screenshot:
 
 You may drag the icon to the bottom menu bar to create a shortcut.
 
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-extra.jpg)
+
 # Step 6:
 Test the script by typing the following command:
 ``` bash
@@ -76,7 +78,7 @@ Double click on the bashrc file, a text editor should show up.
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-1.jpg)
 
-Type in the following at the end of the file:
+Append the following to the end of the file:
 ``` bash
 bash ./kimfetch
 ```
