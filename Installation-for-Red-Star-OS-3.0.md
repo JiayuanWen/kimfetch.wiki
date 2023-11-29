@@ -32,9 +32,13 @@ Boot up your Red Star OS, login, then detach control from your VM (VirtualBox is
 Boot up your Red Star and login. Then, plug in your USB drive.
 
 # Step 4:
-Open up the terminal, shortcut location is shown below:
+Open up the terminal, the location is shown below:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-1.gif)
+
+You can create a shortcut by dragging it onto the dock:
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/4a-2.gif)
 
 ### Step 4a (VM):
 Navigate into the iso with the following command:
@@ -60,7 +64,7 @@ On your terminal, unlock root with `rootsetting`:
 
 For the first prompt, type in your system password. For the second prompt, create your desired root password (top is set password, bottom is confirmation).
 
-Afterward, enter superuser mode with `su` command, type in the root password you created when asked. Your command prompt should turn from `$` to `#`
+Afterward, enter superuser mode with `su` command, type in the root password you created when asked. Your command prompt should change from `$` to `#`
 
 # Step 6:
 Create a folder for RedStar Tools at root's home directory
@@ -79,11 +83,11 @@ cd ~/redstar-tools
 ```
 
 # Step 7:
-Give `defuse.sh` permission to run:
+Give `defuse.sh` permission to execute, then execute the script:
 ``` bash
-chmod u+x ./defuse.sh
+chmod u+x ./defuse.sh; ./defuse.sh
 ```
-Reboot the system as instructed by script. \
+Restart the system as instructed by script. \
 Alternatively, you can follow instructions provided [here](https://github.com/takeshixx/redstar-tools) to defuse Red Star OS manually. 
 
 You may now choose to keep or remove RedStar Tools. To remove:
@@ -92,9 +96,9 @@ cd ..
 rm -rf ./redstar-tools
 ```
 
-Back to normal user mode by typing `exit`, make sure prompt is change from `#` back to `$`.
+Back to normal user mode by typing `exit`, the prompt should change from `#` back to `$`.
 
-You may now unmount your RedStar Tools iso. If you're installing via USB drive, keep it in.
+You may now unmount your RedStar Tools iso. If you're installing via USB drive, keep it plugged in.
 
 # Step 8:
 ### Step 8a (VM):
@@ -108,6 +112,67 @@ You may skip to Step 9.
 
 # Step 9:
 ### Step 9a (VM):
+On your terminal, go into your kimfetch iso:
+``` bash
+cd /media/kimfetch/
+```
 
+Copy the kimfetch script to home directory:
+``` bash
+cp ./kimfetch ~/
+```
+
+### Step 9b (PC):
+Check if you are still on your USB drive with `ls`. If not, refer back to Step 4b:
+``` bash
+cd /media/<your-usb-name> # Or 'cd /mnt/<your-usb-name>' if your USB is mounted to /mnt instead.
+```
+
+Copy the kimfetch script to home directory:
+``` bash
+cp ./kimfetch ~/
+```
+
+Now, navigate to home directory yourself:
+``` bash
+cd ~
+```
+
+# Step 10:
+Give `kimfetch` permission to execute:
+``` bash
+chmod +x ./kimfetch
+```
+
+Test it out by running:
+``` bash
+./kimfetch
+```
+
+# Step 11:
+We are going to edit an important script `.bashrc`, so make a back up for it just in case.
+``` bash
+cp ./.bashrc ./.bashrc-bak
+```
+
+Append the line `bash ./kimfetch` to the end of `.bashrc`
+``` bash
+sed -e '${s/$/\nbash\ .\/kimfetch/}' ./.bashrc >> ./.bashrc
+```
+
+# Clean up:
+The fetch output might look odd initially due to the default size of the terminal window.
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-1.jpg)
+
+Change the window by dragging the bottom right corner:
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-2.jpg)
+
+To button to save current size is located here:
+
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-3.jpg)
+
+You should now have 
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
