@@ -51,7 +51,7 @@ Open up the terminal. The location is shown in screenshot:
 
 You may drag the icon to the bottom menu bar to create a shortcut.
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-extra.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-extra.gif)
 
 # Step 6:
 Test the script by typing the following command:
