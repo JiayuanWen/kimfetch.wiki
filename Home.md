@@ -1,6 +1,6 @@
 <h1 align="center">Kimfetch Wiki</h1>
 
-Kimfetch is a system information script emulating the likeness of [neofetch](https://github.com/dylanaraps/neofetch). The purpose of this script is to work around the issue where normal `neofetch` and `screenfetch` won't execute on Red Star OS due to essencial commands and parameters, as well as the ability to define functions in Shell scripts being missing or removed from the distros.
+Kimfetch is a system information script resembling the likeness of [neofetch](https://github.com/dylanaraps/neofetch). The purpose of this script is to work around the issue where normal `neofetch` and `screenfetch` won't execute on Red Star OS due to essencial commands and parameters, as well as the ability to define functions in Shell scripts being missing or removed from the distros.
 
 <h3 align="left">Entries</h3>
 
