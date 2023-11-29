@@ -59,10 +59,10 @@ cd /mnt/<your-usb-name>
 # Step 5:
 On your terminal, unlock root with `rootsetting`:
 
+For the first prompt, type in your system password. For the second prompt, create your desired root password (top is set password, bottom is confirmation).
+
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/5-1.gif) \
 <sub><sub>Credit: [Mental Outlaw](https://www.youtube.com/@MentalOutlaw)</sub></sub>
-
-For the first prompt, type in your system password. For the second prompt, create your desired root password (top is set password, bottom is confirmation).
 
 Afterward, enter superuser mode with `su` command, type in the root password you created when asked. Your command prompt should change from `$` to `#`
 
