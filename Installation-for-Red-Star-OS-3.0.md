@@ -178,4 +178,6 @@ You should now have a lovely neofetch like output every time you open up the scr
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/screenshot-2.png)
 
+If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
+
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
