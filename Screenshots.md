@@ -7,7 +7,7 @@
 
 ## Red Star OS 3.0
 <p align="left">
-    Coming soon...
+    <img width="1080" src="https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/screenshot2.png" alt="kimfetch screenshot 2">
 </p>
 
 [<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
