@@ -161,6 +161,11 @@ sed -e '${s/$/\nbash\ .\/kimfetch/}' ./.bashrc >> ./.bashrc
 ```
 
 # Clean up:
+Test it out by either exiting and reopening the terminal, or enter the following command:
+``` bash
+clear; ./kimfetch
+```
+
 The fetch output might look odd initially due to the default size of the terminal window.
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/3/c-1.jpg)
