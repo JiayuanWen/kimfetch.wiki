@@ -58,44 +58,25 @@ Navigate back to home directory:
 cd ~
 ```
 
-Test the script by typing the following command:
+Test the script:
 ``` bash
 bash ./kimfetch
 ```
-If the script executes as expected, you may go to Step 6. Otherwise, grant the script permission with the following command:
+If the script executes as expected, you may go to Step 6. Otherwise, grant the script permission to execute:
 ``` bash
 chmod +x ./kimfetch
 ```
-Now try the previous command again.
+Now try executing `kimfetch` again.
 
 # Step 6:
-Enter the following command to copy the `.bashrc` to `bashrc` so that it is visible:
+We are going to edit an important script .bashrc, so make a back up for it just in case.
 ``` bash
-cp ./.bashrc ./bashrc && chmod +wx ./bashrc
+cp ./.bashrc ./.bashrc-bak
 ```
-A file named bashrc should be visible in your home directory.
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/8-1.jpg)
-
-# Step 7:
-Double click on the bashrc file, a text editor should show up. 
-
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-1.jpg)
-
-Append the following to the end of the file:
+Append the line `bash ./kimfetch` to the end of `.bashrc` file:
 ``` bash
-bash ./kimfetch
-```
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-2.jpg)
-
-Save the file
-
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-3.jpg)
-
-# Step 8:
-Now close the editor. Back to your terminal, copy `bashrc` back to `.bashrc` by typing:
-``` bash
-cp ./bashrc ./.bashrc
+sed -e '${s/$/\nbash\ .\/kimfetch/}' ./.bashrc >> ./.bashrc
 ```
 
 # Clean up:
