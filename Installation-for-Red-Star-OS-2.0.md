@@ -24,26 +24,8 @@ Boot up your Red Star OS, login, then detach control from your VM (VirtualBox is
 Boot up your Red Star and login. Then, plug in your USB drive.
 
 # Step 3:
-### Step 3a (VM):
-An icon should show up on your VM desktop. Red Star OS should also prompt you with what to do with the mounted iso. If no prompt, simply double-click the icon. 
+Make sure an icon shows up on your desktop. If system prompt whether to open it, ignore & close it. 
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/4a-1.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-1.jpg)
-
-### Step 3b (PC):
-A drive icon should show up on your desktop, double click it to open it.
-
-# Step 4:
-Copy, then paste the kimfetch file to your home directory.
-
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-2.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-3.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-4.jpg)
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/5-5.jpg)
-
-After that, you may unmount the iso or unplug your USB. 
-
-# Step 5:
 Open up the terminal. The location is shown in screenshot:
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-1.jpg)
@@ -53,18 +35,40 @@ You may drag the icon to the bottom menu bar to create a shortcut.
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/6-extra.gif)
 
-# Step 6:
+# Step 4:
+Navigate to your iso (or USB drive if you're installing from that):
+``` bash
+cd /media/kimfetch
+```
+If location doesn't exist, it's likely at `/mnt`:
+``` bash
+cd /mnt/kimfetch
+```
+
+Copy the kimfetch file to your home directory:
+``` bash
+cp ./kimfetch ~/
+```
+
+You may now unmount the iso file or disconnect the USB drive. 
+
+# Step 5:
+Navigate back to home directory:
+``` bash
+cd ~
+```
+
 Test the script by typing the following command:
 ``` bash
 bash ./kimfetch
 ```
-If the script executes as expected, you may go to Step 8. Otherwise, grant the script permission with the following command:
+If the script executes as expected, you may go to Step 6. Otherwise, grant the script permission with the following command:
 ``` bash
 chmod +x ./kimfetch
 ```
 Now try the previous command again.
 
-# Step 7:
+# Step 6:
 Enter the following command to copy the `.bashrc` to `bashrc` so that it is visible:
 ``` bash
 cp ./.bashrc ./bashrc && chmod +wx ./bashrc
@@ -73,7 +77,7 @@ A file named bashrc should be visible in your home directory.
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/8-1.jpg)
 
-# Step 8:
+# Step 7:
 Double click on the bashrc file, a text editor should show up. 
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-1.jpg)
@@ -88,7 +92,7 @@ Save the file
 
 ![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/9-3.jpg)
 
-# Step 9:
+# Step 8:
 Now close the editor. Back to your terminal, copy `bashrc` back to `.bashrc` by typing:
 ``` bash
 cp ./bashrc ./.bashrc
