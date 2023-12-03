@@ -99,7 +99,7 @@ The option to save current size of terminal as default is shown below:
 # Test It Out!
 You should now have a lovely neofetch like output each time you open the terminal.
 
-![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-4.jpg)
+![](https://github.com/JiayuanWen/kimfetch/blob/main/screenshots/tutorial/2/10-final.jpg)
 
 If you encounter any issue, post it [here](https://github.com/JiayuanWen/kimfetch/issues) and I will gladly help out.
 
