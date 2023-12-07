@@ -1,5 +1,7 @@
 # Function Flags
 ### -c 
+<details>
+ <summary>Click to show detail</summary>
 This flag changes the color scheme of `kimfetch`. By default, `kimfetch` is red for Red Star OS 2.0 and green for 3.0. You can use this flag to overwrite the default. 
 
   * Set it to 1 for red
@@ -17,12 +19,19 @@ Example use:
 ./kimfetch -c 2 # Changes kimfetch to always green
 ./kimfetch -c 1 # Changes kimfetch to always red
 ``` 
+
 <br/>
 <br/>
 <br/>
+
+</details>
+
 <hr>
 
 ### -f
+<details>
+ <summary>Click to show detail</summary>
+
 If you already have a color scheme set, you can return to default by using this flag.
 
 Usage: 
@@ -32,9 +41,15 @@ Usage:
 <br/>
 <br/>
 <br/>
+
+</details>
+
 <hr>
 
 ### -h
+<details>
+ <summary>Click to show detail</summary>
+
 Help page, basically showing abstracted version of this page.
 
 Usage: 
@@ -44,4 +59,7 @@ Usage:
 <br/>
 <br/>
 <br/>
+
+</details>
+
 <hr>
