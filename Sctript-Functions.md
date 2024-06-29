@@ -1,4 +1,7 @@
 # Function Flags
+
+[<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
+
 ### -c 
 <details>
  <summary>Click to show detail</summary>
@@ -63,3 +66,5 @@ Usage:
 </details>
 
 <hr>
+
+[<- Back to homepage](https://github.com/JiayuanWen/kimfetch/wiki)
